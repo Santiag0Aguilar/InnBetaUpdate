@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InnBeta - Soluciones Digitales</title>
+    <link rel="stylesheet" href="build/css/index.css" />
+    <!-- AOS CSS -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header" data-aos="fade-down">
+      <div class="container">
+        <div class="header__logo">
+          <img
+            width="100px"
+            height="100px"
+            src="build/img/logo.png"
+            alt="InnBeta"
+          />
+
+          <svg
+            id="menu-button"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-menu"
+          >
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+        </div>
+
+        <nav class="header__nav">
+          <ul id="nav-menu">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="proyectos.html">Proyectos</a></li>
+            <li>
+              <a href="contacto.html" class="btn-primary"
+                >Solicitar Cotización</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio" data-aos="fade-up">
+      <div class="hero__badge">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="#0094ff"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-sparkles w-4 h-4 text-primary"
+        >
+          <path
+            d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"
+          ></path>
+          <path d="M20 3v4"></path>
+          <path d="M22 5h-4"></path>
+          <path d="M4 17v2"></path>
+          <path d="M5 18H3"></path>
+        </svg>
+        Soluciones digitales para negocios modernos
+      </div>
+
+      <h1 class="hero__title" data-aos="fade-up" data-aos-delay="200">
+        Impulsamos tu negocio <span class="glow">al futuro</span>
+      </h1>
+
+      <p class="hero__subtitle" data-aos="fade-up" data-aos-delay="300">
+        Software profesional y a medida para pymes y negocios locales de Apaxco
+        y alrededores. Tecnología moderna sin precios imposibles.
+      </p>
+
+      <div class="hero__buttons" data-aos="fade-up" data-aos-delay="400">
+        <a href="proyectos.html" class="btn-primary large">Ver Proyectos →</a>
+        <a href="contacto.html" class="btn-outline large"
+          >Solicitar Cotización</a
+        >
+      </div>
+
+      <div class="hero__stats" data-aos="fade-up" data-aos-delay="500">
+        <div class="stat">
+          <h3><span id="contadorLimite" data-limite="10">0</span>+</h3>
+          <p>Proyectos</p>
+        </div>
+        <div class="stat">
+          <h3>100%</h3>
+          <p>Satisfacción</p>
+        </div>
+        <div class="stat">
+          <h3>24/7</h3>
+          <p>Soporte</p>
+        </div>
+        <div class="stat">
+          <h3>Pymes</h3>
+          <p>Enfocados</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="nosotros container" id="Nosotros" data-aos="fade-up">
+      <h2 class="nosotros--title">
+        Somos <span class="resaltar">InnBeta</span>
+      </h2>
+      <p class="nosotros--description">
+        Un equipo de desarrolladores que moderniza negocios y pymes con
+        tecnología personalizada, accesible y diseñada para crecer.
+      </p>
+
+      <div class="nosotros__tarjetas">
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-palette w-7 h-7 text-primary"
+          >
+            <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+            <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+            <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+            <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+            <path
+              d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"
+            ></path>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Diseño moderno</h3>
+            <p>
+              Interfaces elegantes y profesionales que impactan a tus clientes.
+            </p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-code-xml w-7 h-7 text-primary"
+          >
+            <path d="m18 16 4-4-4-4"></path>
+            <path d="m6 8-4 4 4 4"></path>
+            <path d="m14.5 4-5 16"></path>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Software a medida</h3>
+            <p>
+              Soluciones personalizadas según las necesidades de tu negocio.
+            </p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-wallet w-7 h-7 text-primary"
+          >
+            <path
+              d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"
+            ></path>
+            <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Soluciones accesibles</h3>
+            <p>Precios justos pensados para pymes y emprendedores locales.</p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta"
+          data-aos="fade-up"
+          data-aos-delay="400"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-zap w-7 h-7 text-primary"
+          >
+            <path
+              d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"
+            ></path>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Desarrollo rápido</h3>
+            <p>Entregas ágiles sin sacrificar calidad ni funcionalidad.</p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta"
+          data-aos="fade-up"
+          data-aos-delay="500"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-map-pin w-7 h-7 text-primary"
+          >
+            <path
+              d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+            ></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Enfoque local</h3>
+            <p>Conocemos las necesidades de los negocios de Apaxco.</p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+      </div>
+    </section>
+    <!-- SERVICIOS -->
+    <section class="nosotros container" id="Servicios" data-aos="fade-up">
+      <h2 class="nosotros--title">
+        Nuestros <span class="resaltar">Servicios</span>
+      </h2>
+      <p class="nosotros--description">
+        Soluciones tecnológicas completas para hacer crecer tu negocio
+      </p>
+
+      <div class="nosotros__tarjetas">
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta blueBg"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-globe w-8 h-8 text-primary group-hover:text-accent transition-colors duration-500"
+          >
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+            <path d="M2 12h20"></path>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Sitios web premium</h3>
+            <p>
+              Páginas web modernas, rápidas y optimizadas para convertir
+              visitantes en clientes.
+            </p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta blueBg"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-rocket w-8 h-8 text-primary group-hover:text-accent transition-colors duration-500"
+          >
+            <path
+              d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"
+            ></path>
+            <path
+              d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"
+            ></path>
+            <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+            <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Landing pages</h3>
+            <p>
+              Páginas de alto rendimiento diseñadas para campañas y promociones.
+            </p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta blueBg"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-panels-top-left w-8 h-8 text-primary group-hover:text-accent transition-colors duration-500"
+          >
+            <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+            <path d="M3 9h18"></path>
+            <path d="M9 21V9"></path>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Aplicaciones web</h3>
+            <p>Sistemas completos accesibles desde cualquier dispositivo.</p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta blueBg"
+          data-aos="fade-up"
+          data-aos-delay="400"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-database w-8 h-8 text-primary group-hover:text-accent transition-colors duration-500"
+          >
+            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+            <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+            <path d="M3 12A9 3 0 0 0 21 12"></path>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Sistemas administrativos</h3>
+            <p>
+              Control de inventarios, ventas, clientes y más en un solo lugar.
+            </p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta blueBg"
+          data-aos="fade-up"
+          data-aos-delay="500"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-cog w-8 h-8 text-primary group-hover:text-accent transition-colors duration-500"
+          >
+            <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"></path>
+            <path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path>
+            <path d="M12 2v2"></path>
+            <path d="M12 22v-2"></path>
+            <path d="m17 20.66-1-1.73"></path>
+            <path d="M11 10.27 7 3.34"></path>
+            <path d="m20.66 17-1.73-1"></path>
+            <path d="m3.34 7 1.73 1"></path>
+            <path d="M14 12h8"></path>
+            <path d="M2 12h2"></path>
+            <path d="m20.66 7-1.73 1"></path>
+            <path d="m3.34 17 1.73-1"></path>
+            <path d="m17 3.34-1 1.73"></path>
+            <path d="m11 13.73-4 6.93"></path>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Automatización inteligente</h3>
+            <p>Optimiza procesos repetitivos y ahorra tiempo valioso.</p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+        <!-- Tarjeta -->
+        <div
+          class="nosotros__tarjetas--tarjeta blueBg"
+          data-aos="fade-up"
+          data-aos-delay="600"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-message-circle w-8 h-8 text-primary group-hover:text-accent transition-colors duration-500"
+          >
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+          </svg>
+          <!-- Tarjeta texto -->
+          <div class="tarjeta-texto">
+            <h3>Integraciones</h3>
+            <p>
+              Conexión con WhatsApp, PayPal, APIs y herramientas que ya usas.
+            </p>
+          </div>
+        </div>
+        <!-- Fin tarjeta -->
+      </div>
+    </section>
+
+    <!-- TABLA -->
+    <section class="comparativa" data-aos="fade-up">
+      <div class="comparativa__header">
+        <h2>¿Por qué <span class="resaltar">elegirnos</span>?</h2>
+        <p>Tecnología avanzada sin precios imposibles</p>
+      </div>
+
+      <div class="tabla">
+        <div
+          class="tabla__row tabla__row--header"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="tabla__cell">Característica</div>
+          <div class="tabla__cell resaltar">InnBeta</div>
+          <div class="tabla__cell">Agencias tradicionales</div>
+        </div>
+
+        <div class="tabla__row" data-aos="fade-up" data-aos-delay="150">
+          <div class="tabla__cell">Atención personalizada</div>
+          <div class="tabla__cell"><span class="check"></span></div>
+          <div class="tabla__cell"><span class="cross"></span></div>
+        </div>
+
+        <div class="tabla__row" data-aos="fade-up" data-aos-delay="200">
+          <div class="tabla__cell">Precios accesibles</div>
+          <div class="tabla__cell"><span class="check"></span></div>
+          <div class="tabla__cell"><span class="cross"></span></div>
+        </div>
+
+        <div class="tabla__row" data-aos="fade-up" data-aos-delay="250">
+          <div class="tabla__cell">Desarrollo a medida</div>
+          <div class="tabla__cell"><span class="check"></span></div>
+          <div class="tabla__cell"><span class="check"></span></div>
+        </div>
+
+        <div class="tabla__row" data-aos="fade-up" data-aos-delay="300">
+          <div class="tabla__cell">Enfoque en pymes locales</div>
+          <div class="tabla__cell"><span class="check"></span></div>
+          <div class="tabla__cell"><span class="cross"></span></div>
+        </div>
+
+        <div class="tabla__row" data-aos="fade-up" data-aos-delay="350">
+          <div class="tabla__cell">Soporte cercano y rápido</div>
+          <div class="tabla__cell"><span class="check"></span></div>
+          <div class="tabla__cell"><span class="cross"></span></div>
+        </div>
+
+        <div
+          class="tabla__row tabla__row--last"
+          data-aos="fade-up"
+          data-aos-delay="400"
+        >
+          <div class="tabla__cell">Sin costos ocultos</div>
+          <div class="tabla__cell"><span class="check"></span></div>
+          <div class="tabla__cell"><span class="cross"></span></div>
+        </div>
+      </div>
+    </section>
+    <!-- FIN TABLA -->
+    <section class="hero" data-aos="fade-up">
+      <div class="hero__badge">
+        <span>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#0094ff"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-sparkles w-4 h-4 text-primary"
+          >
+            <path
+              d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"
+            ></path>
+            <path d="M20 3v4"></path>
+            <path d="M22 5h-4"></path>
+            <path d="M4 17v2"></path>
+            <path d="M5 18H3"></path>
+          </svg>
+          Comienza hoy</span
+        >
+      </div>
+
+      <h1 class="hero__title">
+        Transformemos tu negocio <span class="glow">juntos</span>
+      </h1>
+
+      <p class="hero__sub">
+        Agenda una consulta gratuita y descubre cómo podemos llevar tu
+        negocio<br />
+        al siguiente nivel con tecnología moderna.
+      </p>
+
+      <a href="contacto.html" class="hero__btn"> Solicitar proyecto → </a>
+    </section>
+
+    <footer class="footer" data-aos="fade-up">
+      <div class="footer__content">
+        <div class="footer__col footer__info">
+          <img
+            width="100px"
+            height="100px"
+            src="build/img/logo.png"
+            alt="InnBeta"
+          />
+
+          <p class="footer__desc">
+            Modernizamos negocios y pymes con tecnología<br />
+            accesible, profesional y diseñada para crecer.
+          </p>
+
+          <ul class="footer__contact">
+            <li><span>✉</span> contacto@innbeta.com</li>
+            <li>
+              <span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-phone w-4 h-4"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  ></path>
+                </svg>
+              </span>
+              +52 55 1234 5678
+            </li>
+            <li>
+              <span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-map-pin w-4 h-4"
+                >
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              Apaxco, Estado de México
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Navegación</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="proyectos.html">Portafolio</a></li>
+            <li><a href="#Servicios">Servicios</a></li>
+            <li><a href="#Nosotros">Nosotros</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Servicios</h3>
+          <ul class="footer__links">
+            <li><a href="#">Sitios web</a></li>
+            <li><a href="#">Landing pages</a></li>
+            <li><a href="#">Aplicaciones web</a></li>
+            <li><a href="#">Automatización</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        © 2025 InnBeta. Todos los derechos reservados.
+      </div>
+    </footer>
+    <script src="build/scripts/app.js" type="module"></script>
+    <!-- AOS JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true,
+        offset: 80,
+      });
+    </script>
+  </body>
+</html>
